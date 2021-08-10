@@ -2,6 +2,8 @@
 
 [Main page](https://github.com/nimbus2009/Arraystats/wiki)
 
+[Repository](https://github.com/nimbus2009/Arraystats/)
+
 [Overview](https://github.com/nimbus2009/Arraystats/wiki/Overview)
 
 [Requirements](https://github.com/nimbus2009/Arraystats/wiki/Requirements)
