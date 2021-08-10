@@ -2,4 +2,4 @@
 
 This module can be used to get **_brief_** and **_quick_** stats for an array given.
 
-[See Usage example]
+[See Usage Examples](https://github.com/nimbus2009/Arraystats/wiki/Example)
