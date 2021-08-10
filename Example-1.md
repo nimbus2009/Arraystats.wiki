@@ -3,9 +3,9 @@
 # Example about arrayStats function
 
 ```python
-import arraystats as at`
+import arraystats as at
 
-arr=[1,2,3,4,5]`
+arr=[1,2,3,4,5]
 
 at.arrayStats(arr)
 ```
