@@ -16,3 +16,5 @@ Is the function for finding the
 > Note:
 
 > This doesn't return the values, it prints them instead
+
+[See example](https://github.com/nimbus2009/Arraystats/wiki/Example-1)
