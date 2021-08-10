@@ -24,7 +24,7 @@
 
 ***
 
-[Examples](https://github.com/nimbus2009/Arraystats/wiki/Example)
+[Examples](https://github.com/nimbus2009/Arraystats/wiki/Examples)
 * [arrayStats()](https://github.com/nimbus2009/Arraystats/wiki/Example-1)
 
 ***
