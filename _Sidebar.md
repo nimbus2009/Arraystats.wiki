@@ -28,3 +28,6 @@
 * [arrayStats()](https://github.com/nimbus2009/Arraystats/wiki/Example-1)
 
 ***
+
+[Versions](https://github.com/nimbus2009/Arraystats/wiki/Versions)
+* [Version 1.0](https://github.com/nimbus2009/Arraystats/wiki/Versions#v10)
