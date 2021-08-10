@@ -13,15 +13,15 @@ at.arrayStats(arr)
 **The output will be:**
 
 ```
-`ArrayStats of the array of integers  [1, 2, 3, 4, 5] -`
+ArrayStats of the array of integers  [1, 2, 3, 4, 5] -
 
-`Mean= 3.0`
+Mean= 3.0
 
-`Median= 3.0`
+Median= 3.0
 
-`Standard deviation= 1.4142135623730951`
+Standard deviation= 1.4142135623730951
 
-`Average= 3.0`
+Average= 3.0
 
-`Range= 4`
+Range= 4
 ```
