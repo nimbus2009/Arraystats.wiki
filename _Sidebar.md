@@ -1,0 +1,11 @@
+![bitmoji](https://sdk.bitmoji.com/render/panel/5ec9454b-e321-4007-a4fb-e1b511ef9e1d-d9a0e0d4-e003-44e6-adad-1187cf1f17d6-v1.png?transparent=1&palette=1&width=246)
+
+[Main page](https://github.com/nimbus2009/Arraystats/wiki)
+
+[Overview](https://github.com/nimbus2009/Arraystats/wiki/Overview)
+
+[Requirements](https://github.com/nimbus2009/Arraystats/wiki/Requirements)
+
+[Usage](https://github.com/nimbus2009/Arraystats/wiki/Usage)
+
+[Functions](https://github.com/nimbus2009/Arraystats/wiki/Functions)
